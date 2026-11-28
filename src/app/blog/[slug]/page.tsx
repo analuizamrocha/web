@@ -14,6 +14,7 @@ import {
   getContentIntentLabel,
 } from '@/lib/blog'
 import { Breadcrumb } from '@/components/ui/Breadcrumb'
+import { FloatingBookingButton } from '@/components/ui/FloatingBookingButton'
 import {
   WHATSAPP_HREF_SECRETARY,
   WEBSITE_URL,
@@ -143,7 +144,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           />
 
           {/* Article Header */}
-          <header className="mx-auto max-w-4xl mb-12 pb-8 border-b border-secondary/20 animate-fade-in">
+          <header data-booking-start className="mx-auto max-w-4xl mb-12 pb-8 border-b border-secondary/20 animate-fade-in">
             <div className="flex flex-wrap gap-2 mb-6">
               <span className="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-primary/10 text-primary">
                 {getContentIntentLabel(post.intent)}
@@ -225,7 +226,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
 
           {/* Article Footer */}
-          <footer className="mx-auto max-w-4xl pt-8">
+          <footer data-booking-end className="mx-auto max-w-4xl pt-8">
             <CallToActionCard
               title="Precisa de acompanhamento especializado?"
               body={
@@ -266,6 +267,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
           </footer>
         </article>
+        <FloatingBookingButton
+          href={WHATSAPP_HREF_SECRETARY}
+          startSelector="[data-booking-start]"
+          endSelector="[data-booking-end]"
+        />
       </section>
     </>
   )
