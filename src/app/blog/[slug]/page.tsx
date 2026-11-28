@@ -219,16 +219,19 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 components={{ img: MdxImage }}
               />
             </div>
-            <RelatedTreatmentCard treatment={getRelatedTreatmentForPost(post.slug)} />
-            <RelatedPostsSection posts={relatedPosts} />
-            {/* Stays pinned while the article scrolls; settles here at the end. */}
+            {/* Pinned while the article text scrolls; settles right after it, before
+                the related cards and footer CTA. On phones and tablets it sits above the floating
+                cookie-preferences button. */}
             <StickyCTABar
-              className="mt-10"
-              eyebrow="Consulta com coloproctologista"
+              className="mt-10 max-lg:bottom-18"
+              eyebrow="Coloproctologia"
               message="Dúvidas sobre seus sintomas? Agende uma avaliação."
               primaryHref={WHATSAPP_HREF_SECRETARY}
               primaryLabel="Agendar consulta"
+              primaryAriaLabel="Agendar consulta pelo WhatsApp"
             />
+            <RelatedTreatmentCard treatment={getRelatedTreatmentForPost(post.slug)} />
+            <RelatedPostsSection posts={relatedPosts} />
           </div>
 
           {/* Article Footer */}

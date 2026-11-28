@@ -71,7 +71,11 @@ test('blog post page renders expected heading and CTA', async ({ page }) => {
     })
   ).toBeVisible()
 
-  await expect(page.getByRole('link', { name: /Agendar consulta/i })).toBeVisible()
+  // Pinned booking bar (visible while reading) and the footer CTA card.
+  await expect(page.getByRole('link', { name: 'Agendar consulta pelo WhatsApp' })).toBeVisible()
+  await expect(
+    page.getByRole('link', { name: /Agendar consulta com coloproctologista/i })
+  ).toBeAttached()
 })
 
 test('treatments page renders heading and treatment cards', async ({ page }) => {

@@ -6,6 +6,8 @@ interface StickyCTABarProps {
   message: string
   primaryHref: string
   primaryLabel: string
+  /** Accessible name for the link when the visible label is not unique on the page. */
+  primaryAriaLabel?: string
   className?: string
 }
 
@@ -14,6 +16,7 @@ export function StickyCTABar({
   message,
   primaryHref,
   primaryLabel,
+  primaryAriaLabel,
   className,
 }: StickyCTABarProps) {
   return (
@@ -37,6 +40,7 @@ export function StickyCTABar({
         href={primaryHref}
         target="_blank"
         rel="noopener noreferrer"
+        aria-label={primaryAriaLabel}
         className={cn(
           'inline-flex h-11 flex-shrink-0 items-center justify-center gap-2 rounded-full',
           'bg-background px-4 sm:px-5 text-sm font-semibold text-primary',
