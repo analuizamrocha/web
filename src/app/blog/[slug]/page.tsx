@@ -13,6 +13,7 @@ import {
   getContentIntentLabel,
 } from '@/lib/blog'
 import { Breadcrumb } from '@/components/ui/Breadcrumb'
+import { StickyCTABar } from '@/components/ui/StickyCTABar'
 import {
   WHATSAPP_HREF_SECRETARY,
   WEBSITE_URL,
@@ -220,6 +221,14 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             </div>
             <RelatedTreatmentCard treatment={getRelatedTreatmentForPost(post.slug)} />
             <RelatedPostsSection posts={relatedPosts} />
+            {/* Stays pinned while the article scrolls; settles here at the end. */}
+            <StickyCTABar
+              className="mt-10"
+              eyebrow="Consulta com coloproctologista"
+              message="Dúvidas sobre seus sintomas? Agende uma avaliação."
+              primaryHref={WHATSAPP_HREF_SECRETARY}
+              primaryLabel="Agendar consulta"
+            />
           </div>
 
           {/* Article Footer */}
