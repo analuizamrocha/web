@@ -1,5 +1,6 @@
 ---
 title: 'Quanto tempo a hemorroida dura e quando procurar um coloproctologista?'
+metaTitle: 'Quanto tempo a hemorroida dura e quando procurar avaliação?'
 metaDescription: 'Hemorroidas podem melhorar, mas também persistir ou voltar com frequência. Entenda quanto tempo os sintomas duram e quando buscar avaliação especializada.'
 slug: 'hemorroida-quanto-tempo-dura-quando-procurar'
 publishDate: '2026-04-08'

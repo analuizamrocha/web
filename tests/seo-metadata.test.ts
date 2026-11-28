@@ -3,6 +3,7 @@ import {
   generateOpenGraphMetadata,
   generateTwitterMetadata,
 } from '@/lib/seo-schemas'
+import { getAllPosts, getPostMetadataTitle } from '@/lib/blog'
 
 const baseMetadata = {
   title: 'Página de teste',
@@ -53,5 +54,29 @@ describe('social metadata helpers', () => {
         alt: baseMetadata.title,
       },
     ])
+  })
+})
+
+describe('blog post metadata titles', () => {
+  it('uses metaTitle as an absolute title, skipping the site-name template', () => {
+    expect(
+      getPostMetadataTitle({ title: 'Título do artigo', metaTitle: 'Título curto' })
+    ).toEqual({ absolute: 'Título curto' })
+  })
+
+  it('falls back to the post title when metaTitle is missing or blank', () => {
+    expect(getPostMetadataTitle({ title: 'Título do artigo' })).toBe('Título do artigo')
+    expect(getPostMetadataTitle({ title: 'Título do artigo', metaTitle: '  ' })).toBe(
+      'Título do artigo'
+    )
+  })
+
+  it('keeps every metaTitle short enough for search results', () => {
+    const postsWithMetaTitle = getAllPosts().filter((post) => post.metaTitle)
+
+    expect(postsWithMetaTitle.length).toBeGreaterThan(0)
+    for (const post of postsWithMetaTitle) {
+      expect(post.metaTitle?.length ?? 0, post.slug).toBeLessThanOrEqual(62)
+    }
   })
 })

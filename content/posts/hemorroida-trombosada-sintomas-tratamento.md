@@ -1,5 +1,6 @@
 ---
 title: "Hemorroida trombosada: sintomas e como o tempo influencia o tratamento"
+metaTitle: "Hemorroida trombosada: sintomas e opções de tratamento"
 metaDescription: "Caroço doloroso e arroxeado pode ser trombose hemorroidária. Entenda a avaliação, as opções de tratamento e os sinais que exigem atendimento."
 slug: "hemorroida-trombosada-sintomas-tratamento"
 publishDate: "2026-10-16"

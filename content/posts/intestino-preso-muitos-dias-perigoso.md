@@ -1,6 +1,7 @@
 ---
 title: 'Intestino preso por muitos dias é perigoso?'
-metaDescription: 'Ficar muitos dias sem evacuar pode indicar constipação intestinal. Saiba o que causa intestino preso, complicações e quando procurar um coloproctologista em Curitiba.'
+metaTitle: 'Intestino preso por muitos dias é perigoso?'
+metaDescription: 'Ficar muitos dias sem evacuar pode indicar constipação. Saiba o que causa intestino preso, complicações e quando procurar um coloproctologista em Curitiba.'
 slug: 'intestino-preso-muitos-dias-perigoso'
 publishDate: '2026-03-16'
 lastModified: '2026-03-16'

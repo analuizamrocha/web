@@ -1,5 +1,6 @@
 ---
 title: 'Síndrome do Intestino Irritável (SII): sintomas, diagnóstico e tratamento personalizado'
+metaTitle: 'Síndrome do intestino irritável (SII): sintomas e tratamento'
 metaDescription: 'Entenda os sintomas da Síndrome do Intestino Irritável (SII), como é feito o diagnóstico e quais tratamentos personalizados ajudam no controle intestinal.'
 slug: 'sindrome-intestino-irritavel-sintomas-diagnostico-tratamento'
 publishDate: '2026-02-23'

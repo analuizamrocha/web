@@ -1,5 +1,6 @@
 ---
 title: "Bolinha no ânus: o que pode ser e quando procurar avaliação?"
+metaTitle: "Bolinha no ânus: o que pode ser e quando procurar avaliação?"
 metaDescription: "Uma bolinha no ânus pode ter diferentes causas. Veja como o início, a dor e os sinais de inflamação orientam a necessidade de avaliação médica."
 slug: "bolinha-no-anus-causas-avaliacao"
 publishDate: "2026-10-16"

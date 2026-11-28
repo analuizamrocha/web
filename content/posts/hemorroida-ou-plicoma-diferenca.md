@@ -1,5 +1,6 @@
 ---
 title: 'Hemorroida ou plicoma: como saber a diferença?'
+metaTitle: 'Hemorroida ou plicoma: como saber a diferença?'
 metaDescription: 'Hemorroida ou plicoma anal? Veja como diferenciar pela origem, pelo comportamento e pelos sintomas, e por que o tratamento de cada um é diferente.'
 slug: 'hemorroida-ou-plicoma-diferenca'
 publishDate: '2026-09-11'
