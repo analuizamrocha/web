@@ -1,5 +1,6 @@
 ---
 title: 'Proctologista e coloproctologista: entenda os termos'
+metaTitle: 'Proctologista e coloproctologista: existe diferença?'
 metaDescription: 'Entenda por que proctologista e coloproctologista costumam aparecer juntos, quais sintomas merecem avaliação e como se preparar para a consulta.'
 slug: 'proctologista-e-coloproctologista-entenda-os-termos'
 publishDate: '2026-05-14'

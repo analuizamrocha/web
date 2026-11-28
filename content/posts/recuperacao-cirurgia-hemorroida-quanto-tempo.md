@@ -1,5 +1,6 @@
 ---
 title: 'Recuperação da cirurgia de hemorroida: quanto tempo leva?'
+metaTitle: 'Recuperação da cirurgia de hemorroida: quanto tempo leva?'
 metaDescription: 'Quanto tempo leva a recuperação da cirurgia de hemorroida? Veja o que esperar nas primeiras semanas, a primeira evacuação e a volta ao trabalho.'
 slug: 'recuperacao-cirurgia-hemorroida-quanto-tempo'
 publishDate: '2026-09-11'

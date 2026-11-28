@@ -69,7 +69,8 @@ export async function generateMetadata({ params }: LocationPageProps): Promise<M
   const pageUrl = `${WEBSITE_URL}${getLocationPath(location.slug)}`
 
   return {
-    title: location.metaTitle,
+    // metaTitle already names the doctor, so skip the "| site name" template.
+    title: { absolute: location.metaTitle },
     description: location.metaDescription,
     alternates: { canonical: pageUrl },
     openGraph: generateOpenGraphMetadata({

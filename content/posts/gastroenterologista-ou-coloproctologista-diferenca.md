@@ -1,5 +1,6 @@
 ---
 title: 'Gastroenterologista ou coloproctologista: qual a diferença?'
+metaTitle: 'Médico do intestino: gastroenterologista ou coloproctologista?'
 metaDescription: 'Entenda a diferença entre gastroenterologista e coloproctologista, quais doenças cada especialista acompanha e quando procurar avaliação.'
 slug: 'gastroenterologista-ou-coloproctologista-diferenca'
 publishDate: '2026-05-20'

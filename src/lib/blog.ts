@@ -79,6 +79,11 @@ export interface BlogCardImage {
  */
 export interface BlogPostMeta {
   title: string
+  /**
+   * Optional search-result title (≤ 60 chars). Rendered as-is, without the
+   * site-name suffix, so the H1 (`title`) can stay unchanged.
+   */
+  metaTitle?: string
   metaDescription: string
   slug: string
   publishDate: string
@@ -262,6 +267,15 @@ export function getPostBySlug(slug: string): BlogPost | null {
     console.error(`Error reading post ${slug}:`, error)
     return null
   }
+}
+
+/**
+ * Title used in <title>, Open Graph and Twitter metadata.
+ * `metaTitle` skips the root layout's "| site name" template; `title` keeps it.
+ */
+export function getPostMetadataTitle(post: Pick<BlogPostMeta, 'title' | 'metaTitle'>) {
+  const metaTitle = post.metaTitle?.trim()
+  return metaTitle ? { absolute: metaTitle } : post.title
 }
 
 /**

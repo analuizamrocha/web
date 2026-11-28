@@ -8,6 +8,7 @@ import {
   getPostBySlug,
   getAllPosts,
   getAllPostSlugs,
+  getPostMetadataTitle,
   generateBlogPostSchema,
   getTargetAudienceLabel,
   getContentIntentLabel,
@@ -48,10 +49,11 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     }
   }
 
-  const blogPostTitle = post.title
+  const metadataTitle = getPostMetadataTitle(post)
+  const blogPostTitle = post.metaTitle?.trim() || post.title
 
   return {
-    title: blogPostTitle,
+    title: metadataTitle,
     description: post.metaDescription,
     keywords: [post.primaryKeyword, ...post.secondaryKeywords],
     openGraph: {
