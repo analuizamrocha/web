@@ -62,6 +62,8 @@ test('blog index renders and links to articles', async ({ page }) => {
 })
 
 test('blog post page renders expected heading and CTA', async ({ page }) => {
+  // Skip the cookie banner; the floating booking button steps aside while it is open.
+  await page.addInitScript(() => localStorage.setItem('lgpd-cookie-consent', 'rejected'))
   await page.goto('/blog/fissura-anal-tratamento')
 
   await expect(
@@ -71,11 +73,19 @@ test('blog post page renders expected heading and CTA', async ({ page }) => {
     })
   ).toBeVisible()
 
-  // Pinned booking bar (visible while reading) and the footer CTA card.
-  await expect(page.getByRole('link', { name: 'Agendar consulta pelo WhatsApp' })).toBeVisible()
-  await expect(
-    page.getByRole('link', { name: /Agendar consulta com coloproctologista/i })
-  ).toBeAttached()
+  const floatingBooking = page.getByRole('link', { name: /pelo WhatsApp/i })
+  // Hidden (and inert) while the article header is on screen.
+  await expect(floatingBooking).toBeHidden()
+
+  // Shows once the reader is inside the article text.
+  await page.locator('.prose h2').first().scrollIntoViewIfNeeded()
+  await expect(floatingBooking).toBeVisible()
+
+  // Steps aside when the footer booking card arrives.
+  const footerBooking = page.getByRole('link', { name: /Agendar consulta com coloproctologista/i })
+  await footerBooking.scrollIntoViewIfNeeded()
+  await expect(footerBooking).toBeVisible()
+  await expect(floatingBooking).toBeHidden()
 })
 
 test('treatments page renders heading and treatment cards', async ({ page }) => {

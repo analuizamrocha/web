@@ -31,6 +31,12 @@ export default function CookieConsent() {
   const [isVisible, setIsVisible] = useState(false)
   const [isOpeningFromTrigger, setIsOpeningFromTrigger] = useState(false)
 
+  // Let other bottom-docked UI (e.g. the blog booking button) step aside while
+  // the banner is on screen.
+  useEffect(() => {
+    document.documentElement.dataset.cookieBanner = showConsent ? 'open' : 'closed'
+  }, [showConsent])
+
   useEffect(() => {
     let showTimer: number | undefined
     let visibleTimer: number | undefined
