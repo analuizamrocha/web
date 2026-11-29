@@ -11,6 +11,14 @@ jobs:
   e2e:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      # Build with a committed snapshot of the Google Fonts CSS instead of the live API.
+      # Google sometimes answers with fonts.gstatic.com/l/font?kit=...&skey=... URLs, and
+      # Turbopack fails on those ("next/font/google queries have exactly one entry").
+      # The font files themselves still download from fonts.gstatic.com, so the CSS and
+      # woff2 output match a live build. Vercel builds don't set this. To refresh it, run
+      # `bun tests/fixtures/google-fonts/update.mjs`.
+      NEXT_FONT_GOOGLE_MOCKED_RESPONSES: ${{ github.workspace }}/tests/fixtures/google-fonts/stylesheets.cjs
 
     steps:
       - name: Checkout

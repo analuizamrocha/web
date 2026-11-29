@@ -17,6 +17,8 @@ import {
 import { validateTrackingUrl } from '@/lib/whatsapp-tracking'
 import { getStructuredData } from '@/lib/structured-data'
 
+// CI builds these from a CSS snapshot. If you change these font options, run
+// `bun tests/fixtures/google-fonts/update.mjs` (tests/google-fonts-fixture.test.ts checks this).
 const montserrat = Montserrat({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
