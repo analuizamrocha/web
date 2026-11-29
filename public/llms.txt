@@ -70,7 +70,7 @@ Para consultar uma fonte, envie `GET` ao URL indicado com `Accept: text/markdown
 ## Cisto pilonidal
 - [Cisto pilonidal voltou: o que muda na avaliação e no tratamento?](https://www.analuizarocha.com.br/blog/cisto-pilonidal-recidivado-tratamento)
 - [Cisto pilonidal: o que é e quando é a melhor hora de operar](https://www.analuizarocha.com.br/blog/cisto-pilonidal-cirurgia-laser-quando-operar)
-- [Cisto pilonidal: sempre precisa de cirurgia?](https://www.analuizarocha.com.br/blog/cisto-pilonidal-precisa-cirurgia)
+- [Cisto pilonidal: o que é, sintomas e tratamento](https://www.analuizarocha.com.br/blog/cisto-pilonidal-precisa-cirurgia)
 
 ## Colonoscopia
 - [Tiraram um pólipo na colonoscopia: e agora?](https://www.analuizarocha.com.br/blog/polipo-retirado-colonoscopia-e-agora)
