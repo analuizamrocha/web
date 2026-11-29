@@ -17,7 +17,7 @@ featured: false
 order: 4
 relatedPosts:
   - "hemorroida-grau-3-tratamento"
-  - "hemorroida-sempre-precisa-cirurgia"
+  - "hemorroida-interna-externa-diferenca"
   - "hemorroida-quanto-tempo-dura-quando-procurar"
 faqs:
   - question: "Toda hemorroida precisa de cirurgia?"
@@ -66,6 +66,8 @@ Durante uma **crise hemorroidária**, quando há inflamação ou **trombose** (f
 Nessa fase, o tratamento deve ser **clínico**, com foco em **aliviar a dor, reduzir o edema e controlar a inflamação**, deixando a avaliação cirúrgica para um momento mais seguro, após a estabilização do quadro.
 
 ![Comparativo entre hemorroidas internas e externas por sintomas e localização](/images/posts/hemorroida-sempre-cirurgica-tratamento/diferenca-hemorroidas-internas-externas.webp)
+
+Sintomas, graus e sinais de alerta de cada tipo estão detalhados em [hemorroida interna e externa: qual é a diferença?](/blog/hemorroida-interna-externa-diferenca).
 
 ## Durante a crise: o tratamento deve ser clínico
 

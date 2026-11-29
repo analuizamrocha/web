@@ -14,7 +14,7 @@ intent: "consideration"
 featured: false
 order: 58
 relatedPosts:
-  - "hemorroida-sempre-precisa-cirurgia"
+  - "hemorroida-sempre-cirurgica-tratamento"
   - "fissura-anal-tratamento"
 faqs:
   - question: "É comum ter hemorroida na gravidez?"
@@ -302,7 +302,7 @@ Se os sintomas persistirem ou houver dúvida sobre o diagnóstico, procure avali
 
 Leia também:
 
-- [Hemorroida sempre precisa de cirurgia?](/blog/hemorroida-sempre-precisa-cirurgia)
+- [Hemorroida é sempre cirúrgica? Quando operar e opções de tratamento](/blog/hemorroida-sempre-cirurgica-tratamento)
 - [Fissura anal: sintomas, tratamentos e como a proctologia pode ajudar](/blog/fissura-anal-tratamento)
 
 ---

@@ -17,7 +17,7 @@ order: 43
 relatedPosts:
   - "hemorroida-grau-3-tratamento"
   - "cirurgia-laser-hemorroida-quando-faz-sentido"
-  - "hemorroida-sempre-precisa-cirurgia"
+  - "hemorroida-sempre-cirurgica-tratamento"
 faqs:
   - question: "Quantas sessões de ligadura elástica podem ser necessárias?"
     answer: "Depende da quantidade de hemorroidas internas e da resposta ao tratamento. Em alguns casos uma única sessão é suficiente; em outros, podem ser necessárias aplicações adicionais."
