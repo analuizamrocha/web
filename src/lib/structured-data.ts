@@ -5,7 +5,8 @@ import {
   WPP_NUMBER_SECRETARY,
   CONTACT_EMAIL,
   WEBSITE_URL,
-  URL_INSTAGRAM,
+  PHYSICIAN_SAME_AS,
+  GOOGLE_BUSINESS_PROFILE_URL,
   ORG_DESCRIPTION,
   PHYSICIAN_DESCRIPTION,
   SERVICES_DESCRIPTION,
@@ -90,7 +91,7 @@ export const structuredData = {
       image: `${WEBSITE_URL}/images/og.png`,
       url: WEBSITE_URL,
       telephone: WPP_NUMBER_SECRETARY_FORMATTED,
-      sameAs: [URL_INSTAGRAM],
+      sameAs: PHYSICIAN_SAME_AS,
       alumniOf: [
         {
           '@type': 'EducationalOrganization',
@@ -234,7 +235,8 @@ export const structuredData = {
       image: `${WEBSITE_URL}/images/og.png`,
       priceRange: '$$',
       openingHours: CLINICA_NASSIF.openingHours,
-      hasMap: `https://maps.google.com/?q=${CLINICA_NASSIF.coordinates.latitude},${CLINICA_NASSIF.coordinates.longitude}`,
+      hasMap: GOOGLE_BUSINESS_PROFILE_URL,
+      sameAs: [GOOGLE_BUSINESS_PROFILE_URL],
     },
   ],
 }
