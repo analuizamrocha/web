@@ -86,6 +86,12 @@ export const TAG_INSTAGRAM = '@analuiza.mrocha'
 export const URL_LINKEDIN =
   'https://www.linkedin.com/in/ana-luiza-moraes-rocha-3728b92aa/'
 
+/** Google Business Profile listing (by cid), so schema ties the site to the Maps entity */
+export const GOOGLE_BUSINESS_PROFILE_URL = 'https://www.google.com/maps?cid=7139899311011957532'
+
+/** Profiles that identify the physician; shared by every `#physician` schema node */
+export const PHYSICIAN_SAME_AS = [URL_INSTAGRAM, URL_LINKEDIN, GOOGLE_BUSINESS_PROFILE_URL]
+
 // =============================================================================
 // WhatsApp Contact
 // =============================================================================
@@ -144,7 +150,7 @@ export const WHATSAPP_HREF_SECRETARY = buildWhatsAppHref(
 // Clínica Nassif Information
 // =============================================================================
 
-/** Google Maps short URL for Clínica Nassif */
+/** Google Maps short URL; opens Dra. Ana Luiza's own listing at Clínica Nassif */
 export const GOOGLE_MAPS_URL = 'https://maps.app.goo.gl/oWS7Zuw2YjE16jV79'
 
 /**

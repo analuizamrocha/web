@@ -17,7 +17,7 @@ featured: false
 order: 9
 relatedPosts:
   - 'cisto-pilonidal-precisa-cirurgia'
-  - 'por-que-meus-sintomas-nunca-melhoram'
+  - 'cisto-pilonidal-recidivado-tratamento'
 faqs:
   - question: 'Laser ou cirurgia convencional: qual é melhor para cisto pilonidal?'
     answer: 'Não existe uma técnica melhor para todos. Doença limitada pode ser avaliada para métodos minimamente invasivos; casos extensos ou recorrentes podem exigir excisão ou retalhos fora da linha média.'

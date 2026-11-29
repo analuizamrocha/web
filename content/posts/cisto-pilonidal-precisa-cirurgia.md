@@ -84,11 +84,11 @@ O exame também ajuda a diferenciar o cisto pilonidal de outras condições da r
 
 Durante crises agudas, pode ser necessário apenas drenar o abscesso.
 
-No entanto, a doença costuma **recidivar** se o trajeto não for tratado. Quem não tem sintomas, por outro lado, pode não precisar de cirurgia.
+No entanto, a doença costuma **[recidivar](/blog/cisto-pilonidal-recidivado-tratamento)** se o trajeto não for tratado. Quem não tem sintomas, por outro lado, pode não precisar de cirurgia.
 
 ## Tratamento cirúrgico
 
-Quando há crises repetidas ou secreção persistente, a cirurgia é o tratamento definitivo para remover o trajeto pilonidal.
+Quando há crises repetidas ou secreção persistente, a [cirurgia](/tratamentos/cx-cisto-pilonidal) é o tratamento definitivo para remover o trajeto pilonidal.
 
 Existem diferentes abordagens.
 
@@ -109,7 +109,7 @@ Em casos selecionados, pode oferecer:
 - menor necessidade de curativos
 - retorno precoce às atividades
 
-A comparação entre as técnicas está em [cisto pilonidal: cirurgia convencional ou laser?](/blog/cisto-pilonidal-cirurgia-laser-quando-operar). A doença pode voltar após qualquer técnica; veja [cisto pilonidal voltou: o que muda no tratamento](/blog/cisto-pilonidal-recidivado-tratamento).
+A comparação entre as técnicas está em [cisto pilonidal: cirurgia convencional ou laser?](/blog/cisto-pilonidal-cirurgia-laser-quando-operar). A doença pode voltar após qualquer técnica.
 
 ## Quando procurar um coloproctologista?
 

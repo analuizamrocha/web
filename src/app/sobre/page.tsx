@@ -10,7 +10,7 @@ import {
   WEBSITE_URL,
   CLINICA_NASSIF,
   DR_NAME,
-  URL_INSTAGRAM,
+  PHYSICIAN_SAME_AS,
   CRM_NUMBER,
   RQE_NUMBER,
   PUC_PR,
@@ -189,7 +189,7 @@ export default function SobrePage() {
               name: org,
             })),
             url: WEBSITE_URL,
-            sameAs: [URL_INSTAGRAM],
+            sameAs: PHYSICIAN_SAME_AS,
             workLocation: {
               '@type': 'MedicalClinic',
               addressLocality: 'Curitiba',

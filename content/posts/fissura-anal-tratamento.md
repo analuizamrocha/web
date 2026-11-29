@@ -1,5 +1,6 @@
 ---
 title: 'Fissura anal: sintomas, tratamentos e como a proctologia pode ajudar'
+metaTitle: 'Fissura anal: o que é, sintomas e tratamento'
 metaDescription: 'Fissura anal causa dor intensa ao evacuar. Conheça sintomas, tratamentos clínicos, botox e cirurgia com proctologista em Curitiba.'
 slug: 'fissura-anal-tratamento'
 publishDate: '2025-12-12'
@@ -18,8 +19,8 @@ intent: 'consideration'
 featured: false
 order: 12
 relatedPosts:
-  - 'dor-ao-evacuar-causas-tratamento'
-  - 'fissura-anal-quando-cirurgia-indicada'
+  - 'fissura-anal-pode-cicatrizar-sozinha'
+  - 'fissura-anal-toxina-botulinica-tratamento'
 faqs:
   - question: 'A fissura anal pode cicatrizar sozinha?'
     answer: 'Sim, em casos agudos e com medidas simples como banhos de assento, dieta rica em fibras e pomadas prescritas pelo médico.'
@@ -109,7 +110,7 @@ O diagnóstico precoce aumenta as chances de tratamento menos invasivo e recuper
 ## Conclusão
 
 A **fissura anal** é uma condição comum, mas que não deve ser ignorada.
-O tratamento varia desde medidas clínicas até procedimentos mais avançados, como [aplicação de toxina botulínica](/tratamentos/toxina-botulinica) e cirurgia.
+O tratamento varia desde medidas clínicas até procedimentos mais avançados, como [aplicação de toxina botulínica](/tratamentos/toxina-botulinica) e [cirurgia](/blog/fissura-anal-quando-cirurgia-indicada).
 
 Se você sofre com **dor ao evacuar** ou suspeita de fissura anal, agende sua avaliação em **proctologista em Curitiba** e descubra a melhor forma de tratamento para o seu caso.
 
