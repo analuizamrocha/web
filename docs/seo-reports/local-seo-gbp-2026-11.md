@@ -46,9 +46,10 @@ These grids were taken **before** the category change, so the January re-run sho
 
 ## Code follow-ups
 
-- [ ] Add the Google Business Profile URL (`https://www.google.com/maps?cid=7139899311011957532`)
-      to the Physician `sameAs` in `src/lib/structured-data.ts`, and point `hasMap` at it instead of
-      a lat/lng query, so the site and the listing are tied to the same entity.
+- [x] Add the Google Business Profile URL (`https://www.google.com/maps?cid=7139899311011957532`)
+      to the physician's `sameAs` (one shared `PHYSICIAN_SAME_AS` list for the home, /sobre and blog
+      schema) and to the LocalBusiness `sameAs`/`hasMap`, so the site and the listing are tied to
+      the same entity.
 - [ ] Align opening hours: the site schema says `Mo-Fr 08:00-19:30` (clinic hours, `CLINICA_NASSIF.openingHours`),
       the profile says Mon–Fri 09:00–18:30. Confirm with the owner which is right, then make both match.
 
