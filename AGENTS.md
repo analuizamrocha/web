@@ -102,3 +102,10 @@ image referenced by a post matches its resolved dimensions.
 7. Run `bun run test:run -- tests/content-discovery.test.ts tests/mdx-image-dimensions.test.ts tests/seo-metadata.test.ts`.
 8. Run `bun run lint` and `bun run build`.
 9. Confirm the blog card image and subtitle are the intended ones.
+
+## SEO Research (OpenSEO)
+
+Before SEO work, read the OpenSEO project context. It holds business facts, the current goal,
+writing rules, key pages and the research log. Follow `docs/openseo.md` for the working loop,
+credit rules and guardrails. This repository is public, so don't copy OpenSEO data
+(Search Console numbers, business decisions, profile identifiers) into files, commits or PRs.
