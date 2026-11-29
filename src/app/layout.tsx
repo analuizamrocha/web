@@ -1,7 +1,7 @@
 import './globals.css'
 
 import type { Metadata } from 'next'
-import { Montserrat, Literata } from 'next/font/google'
+import localFont from 'next/font/local'
 
 import { Header } from '@/components/ui/Header'
 import { Footer } from '@/components/ui/Footer'
@@ -17,24 +17,28 @@ import {
 import { validateTrackingUrl } from '@/lib/whatsapp-tracking'
 import { getStructuredData } from '@/lib/structured-data'
 
-const montserrat = Montserrat({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+// Self-hosted copies of the Google Fonts latin variable files (SIL OFL 1.1),
+// so builds never fetch fonts over the network. See src/app/fonts/README.md.
+const montserrat = localFont({
+  src: './fonts/montserrat-latin-variable.woff2',
+  weight: '400 700',
+  style: 'normal',
   variable: '--font-montserrat',
   display: 'swap',
   preload: true,
   fallback: ['system-ui', 'arial'],
-  adjustFontFallback: true,
+  adjustFontFallback: 'Arial',
 })
 
-const literata = Literata({
-  subsets: ['latin'],
-  weight: ['400', '700'],
+const literata = localFont({
+  src: './fonts/literata-latin-variable.woff2',
+  weight: '400 700',
+  style: 'normal',
   variable: '--font-pt-serif',
   display: 'swap',
   preload: true,
   fallback: ['Georgia', 'serif'],
-  adjustFontFallback: true,
+  adjustFontFallback: 'Times New Roman',
 })
 
 const SITE_BRAND = DR_NAME_ABBREVIATED
