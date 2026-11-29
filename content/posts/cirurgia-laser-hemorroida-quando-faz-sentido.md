@@ -24,7 +24,7 @@ faqs:
   - question: 'Laser substitui cirurgia convencional?'
     answer: 'Não. Laser e cirurgia convencional são abordagens diferentes, indicadas para situações diferentes.'
 relatedPosts:
-  - 'hemorroida-sempre-precisa-cirurgia'
+  - 'hemorroida-sempre-cirurgica-tratamento'
   - 'fases-cicatrizacao-cirurgia-hemorroida'
 ---
 
@@ -172,7 +172,7 @@ Existem pacientes que:
 - podem precisar de ligadura elástica, escleroterapia ou THD
 - não precisam de cirurgia naquele momento
 
-O tratamento precisa ser individualizado. Saiba mais em [hemorroida sempre precisa de cirurgia?](/blog/hemorroida-sempre-precisa-cirurgia).
+O tratamento precisa ser individualizado. Saiba mais em [hemorroida é sempre cirúrgica?](/blog/hemorroida-sempre-cirurgica-tratamento).
 
 ## Quando vale a pena considerar técnicas modernas?
 

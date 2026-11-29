@@ -16,7 +16,7 @@ intent: 'consideration'
 featured: false
 order: 46
 relatedPosts:
-  - 'hemorroida-sempre-precisa-cirurgia'
+  - 'hemorroida-sempre-cirurgica-tratamento'
   - 'ligadura-elastica-ou-cirurgia-hemorroida'
   - 'cirurgia-laser-hemorroida-quando-faz-sentido'
   - 'hemorroida-quanto-tempo-dura-quando-procurar'

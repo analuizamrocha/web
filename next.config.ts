@@ -92,6 +92,12 @@ const nextConfig: NextConfig = {
       destination: '/tratamentos/hpv-anal',
       permanent: true,
     },
+    // Duplicate hemorrhoid-surgery post consolidated into the main article
+    {
+      source: '/blog/hemorroida-sempre-precisa-cirurgia',
+      destination: '/blog/hemorroida-sempre-cirurgica-tratamento',
+      permanent: true,
+    },
     // Old short blog slug — file is cisto-pilonidal-cirurgia-laser-quando-operar
     {
       source: '/blog/cisto-pilonidal-cirurgia-laser',

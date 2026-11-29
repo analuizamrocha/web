@@ -19,7 +19,7 @@ order: 52
 relatedPosts:
   - 'plicoma-anal-por-que-aparece'
   - 'plicoma-anal-vale-a-pena-retirar'
-  - 'hemorroida-sempre-precisa-cirurgia'
+  - 'hemorroida-sempre-cirurgica-tratamento'
 faqs:
   - question: 'Uma pelinha no ânus é sempre plicoma?'
     answer: 'Não. Diferentes alterações podem aparecer na região anal. O exame é importante para confirmar o diagnóstico.'
@@ -142,7 +142,7 @@ Aí as possibilidades são outras. Conforme o tipo e o grau da doença, podem se
 
 ## Toda hemorroida ou todo plicoma precisa de cirurgia?
 
-Não. Muitas hemorroidas podem ser tratadas clinicamente ou com procedimentos ambulatoriais; a indicação cirúrgica depende dos sintomas, da anatomia e do impacto na qualidade de vida. Saiba mais em [hemorroida sempre precisa de cirurgia?](/blog/hemorroida-sempre-precisa-cirurgia).
+Não. Muitas hemorroidas podem ser tratadas clinicamente ou com procedimentos ambulatoriais; a indicação cirúrgica depende dos sintomas, da anatomia e do impacto na qualidade de vida. Saiba mais em [hemorroida é sempre cirúrgica?](/blog/hemorroida-sempre-cirurgica-tratamento).
 
 Da mesma forma, um plicoma pequeno e sem incômodo não precisa ser retirado. A retirada pode ser considerada quando há dificuldade importante de higiene, irritação ou coceira recorrentes, atrito, desconforto ou incômodo estético significativo. Os critérios estão em [plicoma anal: vale a pena retirar?](/blog/plicoma-anal-vale-a-pena-retirar).
 
