@@ -3,7 +3,7 @@ title: 'Plicoma anal: por que ele aparece?'
 metaDescription: 'Por que aparece plicoma anal? Entenda as causas mais comuns, como fissura e trombose hemorroidária, e por que tratar a origem antes de retirar.'
 slug: 'plicoma-anal-por-que-aparece'
 publishDate: '2026-09-11'
-lastModified: '2026-09-11'
+lastModified: '2026-11-29'
 primaryKeyword: 'por que aparece plicoma anal'
 secondaryKeywords:
   - 'causas do plicoma anal'
@@ -44,9 +44,7 @@ Essa alteração pode ser um **plicoma anal**: benigno e, na maioria das vezes, 
 
 ## O que é um plicoma anal?
 
-É uma dobra ou excesso de pele ao redor do ânus. Pode ser pequeno ou volumoso, único ou múltiplo, quase imperceptível ou grande o suficiente para dificultar a higiene.
-
-Muita gente chama qualquer alteração da região de “hemorroida”, mas **plicoma e hemorroida não são a mesma coisa**. A hemorroida envolve os coxins vasculares do canal anal; o plicoma é predominantemente pele. Essa diferença muda o tratamento, e está explicada em detalhes em [hemorroida ou plicoma: como saber a diferença](/blog/hemorroida-ou-plicoma-diferenca).
+É uma dobra ou excesso de pele ao redor do ânus, e **plicoma e hemorroida não são a mesma coisa**. O que é o [plicoma anal](/blog/plicoma-anal-vale-a-pena-retirar), quando observar e quando retirar estão explicados em um artigo próprio; a diferença para a hemorroida, em [hemorroida ou plicoma: como saber a diferença](/blog/hemorroida-ou-plicoma-diferenca).
 
 ## Por que o plicoma aparece?
 
@@ -109,7 +107,7 @@ Não. Se o plicoma não incomoda, não dificulta a higiene, não irrita e não i
 
 A retirada pode fazer sentido quando há dificuldade de higiene, coceira e irritação recorrentes, atrito ou incômodo estético importante. Quando existe indicação, a preferência da Dra. Ana Luiza é realizar o procedimento com **laser de CO₂**, pela precisão no controle da quantidade de pele retirada, sempre preservando pontes de pele saudável. Nenhum instrumento elimina a cicatrização nem garante um resultado.
 
-Os critérios para operar, como é a cirurgia e o que esperar da recuperação estão em [plicoma anal: vale a pena retirar?](/blog/plicoma-anal-vale-a-pena-retirar) e em [plicoma anal e cirurgia a laser](/blog/plicoma-anal-cirurgia-laser).
+Os critérios para operar, como é a cirurgia e o que esperar da recuperação estão em [plicoma anal: o que é e quando vale a pena retirar](/blog/plicoma-anal-vale-a-pena-retirar) e em [plicoma anal e cirurgia a laser](/blog/plicoma-anal-cirurgia-laser).
 
 ## O plicoma pode voltar?
 

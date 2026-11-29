@@ -108,6 +108,7 @@ Procure avaliação com coloproctologista se você apresenta:
 - Prisão de ventre há mais de 3 meses.
 - Sintomas que interferem na qualidade de vida.
 - Sinais de alerta (sangue, dor intensa, perda de peso).
+- [Dor ao evacuar](/blog/dor-ao-evacuar-causas-tratamento) ou sensação de ferida na região anal.
 - Falha no tratamento com medidas gerais.
 
 O diagnóstico precoce permite identificar a causa e estabelecer o tratamento mais adequado.
