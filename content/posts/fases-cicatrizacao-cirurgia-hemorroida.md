@@ -25,7 +25,7 @@ faqs:
     answer: 'Sim. No início, o inchaço e a inflamação podem assustar, mas fazem parte do processo de cicatrização em muitos casos.'
 relatedPosts:
   - 'recuperacao-cirurgia-hemorroida-quanto-tempo'
-  - 'hemorroida-sempre-precisa-cirurgia'
+  - 'hemorroida-sempre-cirurgica-tratamento'
   - 'hemorroida-quanto-tempo-dura-quando-procurar'
 ---
 

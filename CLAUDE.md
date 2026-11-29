@@ -134,6 +134,10 @@ content/
 See `docs/blog-content-playbook.md` for the authoritative post, image, discovery, and
 validation workflow.
 
+**SEO research**: Business context, goals, writing rules, key pages and past research live in
+OpenSEO's project context. Read it before SEO work. See `docs/openseo.md` for the workflow, and
+keep OpenSEO data out of this public repository.
+
 ## Code Standards
 
 ### General Patterns

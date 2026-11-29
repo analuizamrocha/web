@@ -2,7 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
 import type { FAQPage, Question, Answer, Thing } from 'schema-dts'
-import { WEBSITE_URL, SITE_NAME, URL_INSTAGRAM, URL_LINKEDIN } from '@/lib/constants'
+import { WEBSITE_URL, SITE_NAME, PHYSICIAN_SAME_AS } from '@/lib/constants'
 
 /**
  * Target audience enum for blog posts
@@ -359,7 +359,7 @@ export function generateBlogPostSchema(post: BlogPost): {
           name: 'Dra. Ana Luiza Moraes Rocha',
           jobTitle: 'Médica Coloproctologista',
           url: WEBSITE_URL,
-          sameAs: [URL_INSTAGRAM, URL_LINKEDIN],
+          sameAs: PHYSICIAN_SAME_AS,
           knowsAbout: [
             'Coloproctologia',
             'Cirurgia Colorretal',
