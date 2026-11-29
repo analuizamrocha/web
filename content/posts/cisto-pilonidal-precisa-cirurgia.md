@@ -25,6 +25,9 @@ faqs:
     answer: 'Pode ocorrer recidiva, independentemente da técnica.'
   - question: 'Quanto tempo dura a recuperação?'
     answer: 'Depende da técnica utilizada e da extensão da doença.'
+relatedPosts:
+  - 'cisto-pilonidal-cirurgia-laser-quando-operar'
+  - 'cisto-pilonidal-recidivado-tratamento'
 ---
 
 _O cisto pilonidal é uma condição relativamente comum, especialmente em adultos jovens._
@@ -56,11 +59,11 @@ Isso pode levar à formação de:
 
 Durante crises agudas, pode ser necessário apenas drenar o abscesso.
 
-No entanto, a doença costuma **recidivar** se o trajeto não for tratado.
+No entanto, a doença costuma **[recidivar](/blog/cisto-pilonidal-recidivado-tratamento)** se o trajeto não for tratado.
 
 ## Tratamento cirúrgico
 
-A cirurgia é o tratamento definitivo para remover o trajeto pilonidal.
+A [cirurgia](/tratamentos/cx-cisto-pilonidal) é o tratamento definitivo para remover o trajeto pilonidal.
 
 Existem diferentes abordagens.
 

@@ -24,6 +24,9 @@ faqs:
     answer: 'Esse risco existe em técnicas que envolvem corte muscular, como a esfincterotomia. Por isso a indicação deve ser criteriosa e individualizada.'
   - question: 'Laser pode ser usado no tratamento cirúrgico da fissura?'
     answer: 'Em alguns casos, técnicas minimamente invasivas com laser podem ser consideradas, com o objetivo de menor dano tecidual e recuperação mais confortável.'
+relatedPosts:
+  - 'fissura-anal-tratamento'
+  - 'fissura-anal-toxina-botulinica-tratamento'
 ---
 
 _Quando o tratamento clínico da fissura anal não é suficiente, a cirurgia pode ser a próxima etapa, e existem técnicas com perfis diferentes de risco e recuperação._
@@ -36,7 +39,7 @@ Embora muitas fissuras melhorem com tratamento clínico, algumas evoluem para fo
 
 ## O que é a fissura anal
 
-A fissura anal é uma **pequena ferida na mucosa do canal anal**. Ela costuma surgir após evacuação com fezes endurecidas, constipação, esforço evacuatório excessivo ou trauma local.
+A [fissura anal](/blog/fissura-anal-tratamento) é uma **pequena ferida na mucosa do canal anal**. Ela costuma surgir após evacuação com fezes endurecidas, constipação, esforço evacuatório excessivo ou trauma local.
 
 A dor ocorre porque a região possui grande quantidade de terminações nervosas. Quando há espasmo do esfíncter anal associado, a cicatrização fica prejudicada e a fissura pode se tornar crônica.
 
