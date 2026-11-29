@@ -53,6 +53,8 @@ Os sinais mais comuns são:
 
 Outras doenças de pele podem se parecer com o cisto pilonidal. O exame é importante para confirmar o diagnóstico e mapear a extensão.
 
+Causas, sintomas e diagnóstico estão reunidos em [cisto pilonidal: o que é, sintomas e tratamento](/blog/cisto-pilonidal-precisa-cirurgia).
+
 ## Abscesso agudo e doença crônica são situações diferentes
 
 Quando há abscesso doloroso, a prioridade costuma ser drenar o pus e controlar a infecção. Essa drenagem alivia a crise, mas não necessariamente elimina os trajetos responsáveis por novos episódios.
